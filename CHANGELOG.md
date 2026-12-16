@@ -1,5 +1,12 @@
 # Semantic Release Automated Changelog
 
+# [5.33.0](https://github.com/AlaskaAirlines/Icons/compare/v5.32.0...v5.33.0) (2026-12-16)
+
+
+### Features
+
+* **interface:** add share-link-stroke icon AB[#1697936](https://github.com/AlaskaAirlines/Icons/issues/1697936) ([ebacce9](https://github.com/AlaskaAirlines/Icons/commit/ebacce9d155e05c558e6b696924abea11a005520))
+
 # [5.32.0](https://github.com/AlaskaAirlines/Icons/compare/v5.31.0...v5.32.0) (2026-11-09)
 
 
