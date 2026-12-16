@@ -1745,6 +1745,12 @@
       "deprecated": true
     },
     {
+      "title": "Share link",
+      "name": "share-link-stroke",
+      "desc": "Share link",
+      "category": "interface"
+    },
+    {
       "name": "linkedin",
       "desc": "LinkedIn's logo",
       "category": "social"
