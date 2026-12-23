@@ -20,7 +20,7 @@ The [auro-icon](/components/auro/icon) element is probably the most straight for
 
 ### Change the color and size
 
-All icons come with a baseline color, `var(--auro-color-icon-primary-on-light)`, but this is easily over-written with the `customColor` attribute of the element. The same goes for changing the default size of the icon as well, using the `customSize` attribute.
+Icons use the color set by the `--ds-auro-icon-color` custom property, which defaults to `var(--ds-basic-color-texticon-default)`. Add the `customColor` attribute to make the icon use the color of the surrounding text instead. To change the icon's size, set the `--ds-auro-icon-size` custom property. It sets both the width and height, so the icon stays square.
 
 <div class="exampleWrapper">
   <auro-icon
@@ -33,8 +33,7 @@ All icons come with a baseline color, `var(--auro-color-icon-primary-on-light)`,
 
 <div class="exampleWrapper">
   <auro-icon
-    style="width: 10rem"
-    customSize
+    style="--ds-auro-icon-size: 10rem"
     category="terminal"
     name="plane-diag-fill">
   </auro-icon>
@@ -49,8 +48,7 @@ All icons come with a baseline color, `var(--auro-color-icon-primary-on-light)`,
 </auro-icon>
 
 <auro-icon
-  style="width: 10rem"
-  customSize
+  style="--ds-auro-icon-size: 10rem"
   category="terminal"
   name="plane-diag-fill">
 </auro-icon>
